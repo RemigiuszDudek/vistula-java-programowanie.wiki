@@ -10,4 +10,5 @@
 5. Wypełnij pole `Project Name` znaczącą nazwą
 6. Finish
 
-
+# 02. W jaki sposób mogę otworzyć klasę main?
+Przykład klasy main zamieściłem w tym repozytorium [Main.java](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/java/org/vistula/dudekre/Main.java)
