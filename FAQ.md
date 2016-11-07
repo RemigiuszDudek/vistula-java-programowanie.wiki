@@ -1,4 +1,4 @@
-# W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?
+# 01. W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?
 1. Otwórz Intellij
 2. Z głównego menu wybierz `File -> New -> Project...`
 ![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/01a.CreateNewProject.png)
