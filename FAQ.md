@@ -1,6 +1,6 @@
 Spis pytań
 * [01. W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#01-w-jaki-spos%C3%B3b-mog%C4%99-stworzy%C4%87-projek-tak-jak-tworzyli%C5%9Bmy-go-na-zaj%C4%99ciach)
-* [02. W jaki sposób mogę otworzyć klasę main?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#02-w-jaki-spos%C3%B3b-mog%C4%99-otworzy%C4%87-klas%C4%99-main)
+* [02. W jaki sposób mogę utworzyć klasę main?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#02-w-jaki-spos%C3%B3b-mog%C4%99-outworzy%C4%87-klas%C4%99-main)
 
 # 01. W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?
 1. Otwórz Intellij
@@ -12,8 +12,8 @@ Spis pytań
 5. Wypełnij pole `Project Name` znaczącą nazwą
 6. Finish
 
-# 02. W jaki sposób mogę otworzyć klasę main?
-Przykład klasy main zamieściłem w tym repozytorium [Main.java](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/java/org/vistula/dudekre/Main.java)
+# 02. W jaki sposób mogę utworzyć klasę main?
+Przykład klasy z metodą main zamieściłem w niniejszym repozytorium [Main.java](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/java/org/vistula/dudekre/Main.java)
 Klasa oczywiście nie musi się nazywać Main, ważne natomiast żeby miała w sobie zdefiniowaną metodę `main` o **dokładnie** takiej sygnaturze:
 ```
 public static void main(String[] args) {
