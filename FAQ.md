@@ -29,4 +29,5 @@ Jak bardzo dużo rzeczy w Intellij, skróty działają kontekstowo. Jeśli w dan
 
 # 04. Wszędzie gdzie czytam o automatach i Selenium piszą o Eclipse i Python
 Selenium możemy zintegrować zarówno z Python'em jak i z Java'ą (a tak na prawdę to jeszcze z C#, Ruby, JavaScript, Perl). Nie ma większego znaczenia, którą technologię wybierzesz, polecam wybrać tą, w której ekspertów masz dookoła siebie w pracy - chętniej pomogą. Jeśli chodzi o Eclipse .vs. Intellij to również są tylko narzędzia, możemy tworzyć kod w Javie zarówno korzystając z Eclipse'a jak i z Intellij. W tym przypadku także polecam wybrać to narzędzie, które wykorzystujecie w projekcie z tego samego powodu - więcej ludzi, którzy mogą pomóc. 
+
 Do repozytorium dodałem przykładowy [test z użyciem WebDriver'a](https://github.com/RemigiuszDudek/vistula-java-programowanie/tree/master/src/test/java/org/vistula/dudekre/webdriver) oraz bardzo podstawowego wzorca PageObject (będziemy do niego dochodzić na przyszłych zajeciach) dla Firefoxa, zachęcam do przeglądnięcia.
