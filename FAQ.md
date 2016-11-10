@@ -36,3 +36,4 @@ Do repozytorium dodałem przykładowy [test z użyciem WebDriver'a dla Firefoxa]
 # 05. Jaką polecasz literaturę do Javy? Najlepiej jakąś książkę z ćwiczeniami.
 * [Head First Java](http://helion.pl/ksiazki/head-first-java-edycja-polska-rusz-glowa-kathy-sierra-bert-bates,hfjava.htm) - dobra pozycja, przystępnie napisana z dużą ilością ćwieczeń
 * [Java for testers](https://leanpub.com/javaForTesters) - przeglądnąłem tylko darmową próbkę na leanpub'ie, nie mniej słyszałem wiele dobrego o tej książce i z próbki widzę, że jest napisana w podobnym duchu jak ja prowadzę zajęcia  no i ma również dużo ćwiczeń - potencjalny minus, nie ma tłumaczenia na język polski
+* [Kurs na Udemy - Java for complete beginners](https://www.udemy.com/java-tutorial/) - dobry kurs, niestety tylko po angielsku
