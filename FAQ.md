@@ -3,6 +3,7 @@ Spis pytań
 * [02. W jaki sposób mogę utworzyć klasę main?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#02-w-jaki-spos%C3%B3b-mog%C4%99-outworzy%C4%87-klas%C4%99-main)
 * [03. Z niewiadomych przyczyn nie działa mi skrót sout](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#03-z-niewiadomych-przyczyn-nie-dzia%C5%82a-mi-skr%C3%B3t-sout)
 * [04. Wszędzie gdzie czytam o automatach i Selenium piszą o Eclipse i Python](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#04-wsz%C4%99dzie-gdzie-czytam-o-automatach-i-selenium-pisz%C4%85-o-eclipse-i-python)
+* [05. Jaką polecasz literaturę do Javy? Najlepiej jakąś książkę z ćwiczeniami](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#05-jak%C4%85-polecasz-literatur%C4%99-do-javy-najlepiej-jak%C4%85%C5%9B-ksi%C4%85%C5%BCk%C4%99-z-%C4%87wiczeniami)
 
 # 01. W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?
 1. Otwórz Intellij
@@ -33,5 +34,5 @@ Selenium możemy zintegrować zarówno z Python'em jak i z Java'ą (a tak na pra
 Do repozytorium dodałem przykładowy [test z użyciem WebDriver'a dla Firefoxa](https://github.com/RemigiuszDudek/vistula-java-programowanie/tree/master/src/test/java/org/vistula/dudekre/webdriver) oraz bardzo podstawowej formy wzorca PageObject (będziemy do niego dochodzić na przyszłych zajeciach), zachęcam do przeglądnięcia. [Tu znajdziecie dokładnie zmiany jakie zrobiłem żeby zaczęło to działać](https://github.com/RemigiuszDudek/vistula-java-programowanie/commit/7ca052078b5be15b7fdfa99c968ec09940475e8f). Testowałem to z Firefox 49.0.2, użyta wersja Selenium Webdriver może nie być kompatybilna z innymi wersjami Firefox'a.
 
 # 05. Jaką polecasz literaturę do Javy? Najlepiej jakąś książkę z ćwiczeniami.
-[Head Firs Java](http://helion.pl/ksiazki/head-first-java-edycja-polska-rusz-glowa-kathy-sierra-bert-bates,hfjava.htm) - dobra pozycja, przystępnie napisana z dużą ilością ćwieczeń
-[Java for testers](https://leanpub.com/javaForTesters) - przeglądnąłem tylko darmową próbkę na leanpub'ie, nie mniej słyszałem wiele dobrego o tej książce i z próbki widzę, że jest napisana w podobnym duchu jak ja prowadzę zajęcia  no i ma również dużo ćwiczeń - potencjalny minus, nie ma tłumaczenia na język polski
+* [Head First Java](http://helion.pl/ksiazki/head-first-java-edycja-polska-rusz-glowa-kathy-sierra-bert-bates,hfjava.htm) - dobra pozycja, przystępnie napisana z dużą ilością ćwieczeń
+* [Java for testers](https://leanpub.com/javaForTesters) - przeglądnąłem tylko darmową próbkę na leanpub'ie, nie mniej słyszałem wiele dobrego o tej książce i z próbki widzę, że jest napisana w podobnym duchu jak ja prowadzę zajęcia  no i ma również dużo ćwiczeń - potencjalny minus, nie ma tłumaczenia na język polski
