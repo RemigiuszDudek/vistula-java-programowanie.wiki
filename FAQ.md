@@ -4,6 +4,11 @@ Spis pytań
 * [03. Z niewiadomych przyczyn nie działa mi skrót sout](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#03-z-niewiadomych-przyczyn-nie-dzia%C5%82a-mi-skr%C3%B3t-sout)
 * [04. Wszędzie gdzie czytam o automatach i Selenium piszą o Eclipse i Python](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#04-wsz%C4%99dzie-gdzie-czytam-o-automatach-i-selenium-pisz%C4%85-o-eclipse-i-python)
 * [05. Jaką polecasz literaturę do Javy? Najlepiej jakąś książkę z ćwiczeniami](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#05-jak%C4%85-polecasz-literatur%C4%99-do-javy-najlepiej-jak%C4%85%C5%9B-ksi%C4%85%C5%BCk%C4%99-z-%C4%87wiczeniami)
+# 00. Jaki jest termin oddawania zadań domowych?
+Umówmy się na "tydzień przed następnym zjazdem", żebym miał czas na sparwdzenie i poprawienie wszystkich prac. Czyli tak by się kształtował grafik
+* 06-11 dzień 1 -> zadanie domowe do 27.11
+* 04.12 dzień 2 -> zadanie domowe do 08.01
+* 14.01 dzień 3 -> brak zadania domowego
 
 # 01. W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?
 1. Otwórz Intellij
