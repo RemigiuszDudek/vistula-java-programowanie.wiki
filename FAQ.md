@@ -1,5 +1,5 @@
 Spis pytań
-* [# 00. Jaki jest termin oddawania zadań domowych?]()
+* [00. Jaki jest termin oddawania zadań domowych?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#00-jaki-jest-termin-oddawania-zada%C5%84-domowych)
 * [01. W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#01-w-jaki-spos%C3%B3b-mog%C4%99-stworzy%C4%87-projek-tak-jak-tworzyli%C5%9Bmy-go-na-zaj%C4%99ciach)
 * [02. W jaki sposób mogę utworzyć klasę main?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#02-w-jaki-spos%C3%B3b-mog%C4%99-outworzy%C4%87-klas%C4%99-main)
 * [03. Z niewiadomych przyczyn nie działa mi skrót sout](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#03-z-niewiadomych-przyczyn-nie-dzia%C5%82a-mi-skr%C3%B3t-sout)
