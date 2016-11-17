@@ -9,7 +9,7 @@ Spis pytań
 
 # 00. Jaki jest termin oddawania zadań domowych?
 Umówmy się na "tydzień przed następnym zjazdem", żebym miał czas na sparwdzenie i poprawienie wszystkich prac. Czyli tak by się kształtował grafik
-* 06-11 dzień 1 -> zadanie domowe do 27.11
+* 06.11 dzień 1 -> zadanie domowe do 27.11
 * 04.12 dzień 2 -> zadanie domowe do 08.01
 * 14.01 dzień 3 -> brak zadania domowego
 
