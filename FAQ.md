@@ -12,6 +12,7 @@ Umówmy się na "tydzień przed następnym zjazdem", żebym miał czas na sparwd
 * 06.11 dzień 1 -> zadanie domowe do 27.11
 * 04.12 dzień 2 -> zadanie domowe do 08.01
 * 14.01 dzień 3 -> brak zadania domowego
+
 Jeśli ktoś nie zdoła przesłać zadania domowego w wskazanym terminie, konsekwencją będą następujące:
 * ja mogę nie mieć czasu sprawdzić, 
 * dana osoba nie będzie wiedziała czy idzie w dobrym kierunku oraz czy zrozumiała dobrze materiał dnia pierwszego
