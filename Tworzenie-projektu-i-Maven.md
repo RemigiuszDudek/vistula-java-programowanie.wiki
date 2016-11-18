@@ -1,5 +1,6 @@
 Spis pytań
 * [01. W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Tworzenie-projektu-i-Maven#01-w-jaki-spos%C3%B3b-mog%C4%99-stworzy%C4%87-projekt-tak-jak-tworzyli%C5%9Bmy-go-na-zaj%C4%99ciach)
+* [02.  Mimo, że używam konwencji nazewnictwa dla Group.ID (np. org.vistula.kowalskij.test) to nie widzę pożądanej struktury folderów w zakładce projekt](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Tworzenie-projektu-i-Maven#02--mimo-%C5%BCe-u%C5%BCywam-konwencji-nazewnictwa-dla-groupid-np-orgvistulakowalskijtest-to-nie-widz%C4%99-po%C5%BC%C4%85danej-struktury-folder%C3%B3w-w-zak%C5%82adce-projekt)
 
 # 01. W jaki sposób mogę stworzyć projekt tak jak tworzyliśmy go na zajęciach?
 1. Otwórz Intellij
@@ -14,6 +15,6 @@ Spis pytań
 ![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/Maven01c-ProjectStructure.PNG)
 
 # 02.  Mimo, że używam konwencji nazewnictwa dla Group.ID (np. org.vistula.kowalskij.test) to nie widzę pożądanej struktury folderów w zakładce projekt
-Struktura o której mówisz to pakiety Java'owe. Po stworzeniu projektu ani Maven ani Intellij nie utworzą nam pakietów, trzeba je utworzyć ręcznie. Klikając prawym przyciskiem muszy (lub wciskając skrót CTRL+Insert) na katalog `java` w katalogu `src/main` lub `src/test` w zależności od tego czy chcemy stworzyć pakiet w kodzie produkcyjnym czy też w kodzie testowym.
+Struktura o której mówisz to pakiety Java'owe. Po stworzeniu projektu ani Maven ani Intellij nie utworzą nam pakietów, trzeba je utworzyć ręcznie. Klikając prawym przyciskiem myszy (lub wciskając skrót CTRL+Insert) na katalog `java` w katalogu `src/main` lub `src/test` w zależności od tego czy chcemy stworzyć pakiet w kodzie produkcyjnym czy też w kodzie testowym.
 ![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/CreateProject02-CreatePackage.png)
 
