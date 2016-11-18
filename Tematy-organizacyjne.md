@@ -19,4 +19,4 @@ Jeśli ktoś nie zdoła przesłać zadania domowego w wskazanym terminie, konsek
 Zakładam, że wszyscy chcecie się nauczyć więc wystarczającą karą dla Was jest fakt, że straciliście kilka niedziel (i być może trochę pieniędzy) niewiele zyskawszy w zamian, dlatego też algorym oceniania jest następujący:
 * Oceną startową jest 4.0
 * Jeśli ktoś podjął wysiłek rozwiązania zadań domowych dostaje 5.0
-* W sytuacja spornych dostaje 4.5 - nie spodziewam się takich sytuacji
+* W sytuacjach spornych dostaje 4.5 - nie spodziewam się takich sytuacji
