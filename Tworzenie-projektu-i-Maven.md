@@ -22,3 +22,9 @@ Struktura o której mówisz to pakiety Java'owe. Po stworzeniu projektu ani Mave
 # 03. Dlaczego po otwarciu projektu z zajęć w pliku `pom.xml` wszystko wygląda w porządku (nic nie podkreśla na czerwono), a w momencie stworzenia własnego projektu i skopiowaniu struktury pliku `pom.xml` do swojego pliku `pom.xml` podkreśla mi wersję importowanych frameworków
 Najprawdopodobniej konfiguracja Maven'a w Intellij wskazuje na domyślne repozytorium lokalne a nie na to z którego korzystaliśmy na zajęciach. Nie jest to problem, ponieważ biblioteki z których korzystaliśmy na zajęciach są standardowe i bez problemu Maven ściągnie je ze swojego repozytorium centralnego (musisz mieć dostęp do internetu). Jedyne co trzeba zrobić to odświerzyć projekt Maven'owy.
 ![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/Maven03-Re-importMavenProject.PNG)
+
+# 04. Bardzo przydałaby się dokładniejsza instrukcja odnośnie mavena
+Zainteresowanych odsyłam do materiałów na sieci, Maven jest z nami od bardzo długiego czasu i zebrało się tych materiałów bardzo dużo
+* [Tutorial dla początkujących](https://www.tutorialspoint.com/maven/)
+* [Oficjalny tutorial Maven'a (dość zaawansowany)](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
+* [Mnóstwo materiałów na youtube] (https://www.google.pl/search?q=maven+tutorial&ie=utf-8&oe=utf-8&client=firefox-b&gfe_rd=cr&ei=UY4uWMLuHcav8wfEuIT4Bw#q=maven+tutorial&safe=strict&tbm=vid)
