@@ -1,33 +1,10 @@
 Spis pytań
-* [00. Jaki jest termin oddawania zadań domowych?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#00-jaki-jest-termin-oddawania-zada%C5%84-domowych)
-* [01. W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#01-w-jaki-spos%C3%B3b-mog%C4%99-stworzy%C4%87-projek-tak-jak-tworzyli%C5%9Bmy-go-na-zaj%C4%99ciach)
+* [Tematy organizacyjne](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Tematy-organizacyjne)
+* [Tworzenie projektu i Maven](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Tworzenie-projektu-i-Maven)
 * [02. W jaki sposób mogę utworzyć klasę main?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#02-w-jaki-spos%C3%B3b-mog%C4%99-outworzy%C4%87-klas%C4%99-main)
 * [03. Z niewiadomych przyczyn nie działa mi skrót sout](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#03-z-niewiadomych-przyczyn-nie-dzia%C5%82a-mi-skr%C3%B3t-sout)
 * [04. Wszędzie gdzie czytam o automatach i Selenium piszą o Eclipse i Python](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#04-wsz%C4%99dzie-gdzie-czytam-o-automatach-i-selenium-pisz%C4%85-o-eclipse-i-python)
 * [05. Jaką polecasz literaturę do Javy? Najlepiej jakąś książkę z ćwiczeniami](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/FAQ#05-jak%C4%85-polecasz-literatur%C4%99-do-javy-najlepiej-jak%C4%85%C5%9B-ksi%C4%85%C5%BCk%C4%99-z-%C4%87wiczeniami)
-
-
-# 00. Jaki jest termin oddawania zadań domowych?
-Umówmy się na "tydzień przed następnym zjazdem", żebym miał czas na sparwdzenie i poprawienie wszystkich prac. Czyli tak by się kształtował grafik
-* 06.11 dzień 1 -> zadanie domowe do 27.11
-* 04.12 dzień 2 -> zadanie domowe do 08.01
-* 14.01 dzień 3 -> brak zadania domowego
-
-Jeśli ktoś nie zdoła przesłać zadania domowego w wskazanym terminie, konsekwencją będą następujące:
-* ja mogę nie mieć czasu sprawdzić, 
-* dana osoba nie będzie wiedziała czy idzie w dobrym kierunku oraz czy zrozumiała dobrze materiał dnia pierwszego
-* bez dobrego opanowania materiału dnia pierwszego znacząco utrudnione będzie wejście w dzień drugi
-* dana osoba wyniesie z zajęć dużo mniej niż by mogła wynieść
-
-# 01. W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?
-1. Otwórz Intellij
-2. Z głównego menu wybierz `File -> New -> Project...`
-![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/01a.CreateNewProject.png)
-3. Pamiętaj by w wybrać odpowiedni tym projektu (lewa cześć okna) - `Maven` -> Next
-![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/01b.CreateMavenProject.PNG)
-4. Wypełnij `GroupId`, `ArtefactId` -> Next
-5. Wypełnij pole `Project Name` znaczącą nazwą
-6. Finish
 
 # 02. W jaki sposób mogę utworzyć klasę main?
 Przykład klasy z metodą main zamieściłem w niniejszym repozytorium [Main.java](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/java/org/vistula/dudekre/Main.java)
