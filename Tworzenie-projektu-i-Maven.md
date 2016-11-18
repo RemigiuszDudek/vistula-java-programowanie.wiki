@@ -18,3 +18,6 @@ Spis pytań
 Struktura o której mówisz to pakiety Java'owe. Po stworzeniu projektu ani Maven ani Intellij nie utworzą nam pakietów, trzeba je utworzyć ręcznie. Klikając prawym przyciskiem myszy (lub wciskając skrót CTRL+Insert) na katalog `java` w katalogu `src/main` lub `src/test` w zależności od tego czy chcemy stworzyć pakiet w kodzie produkcyjnym czy też w kodzie testowym.
 ![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/CreateProject02-CreatePackage.png)
 
+# 03. Dlaczego po otwarciu projektu z zajęć w pliku `pom.xml` wszystko wygląda w porządku (nic nie podkreśla na czerwono), a w momencie stworzenia własnego projektu i skopiowaniu struktury pliku `pom.xml` do swojego pliku `pom.xml` podkreśla mi wersję importowanych frameworków
+Najprawdopodobniej konfiguracja Maven'a w Intellij wskazuje na domyślne repozytorium lokalne a nie na to z którego korzystaliśmy na zajęciach. Nie jest to problem, ponieważ biblioteki z których korzystaliśmy na zajęciach są standardowe i bez problemu Maven ściągnie je ze swojego repozytorium centralnego (musisz mieć dostęp do internetu). Jedyne co trzeba zrobić to odświerzyć projekt Maven'owy.
+![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/Maven03-Re-importMavenProject.PNG)
