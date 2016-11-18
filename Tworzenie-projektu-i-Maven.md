@@ -1,3 +1,6 @@
+Spis pytań
+* [01. W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Tworzenie-projektu-i-Maven#01-w-jaki-spos%C3%B3b-mog%C4%99-stworzy%C4%87-projek-tak-jak-tworzyli%C5%9Bmy-go-na-zaj%C4%99ciach)
+
 # 01. W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?
 1. Otwórz Intellij
 2. Z głównego menu wybierz `File -> New -> Project...`
