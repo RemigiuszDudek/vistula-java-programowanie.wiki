@@ -1,6 +1,7 @@
 Spis pytań
 * [01. W jaki sposób mogę stworzyć projek tak jak tworzyliśmy go na zajęciach?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Tworzenie-projektu-i-Maven#01-w-jaki-spos%C3%B3b-mog%C4%99-stworzy%C4%87-projekt-tak-jak-tworzyli%C5%9Bmy-go-na-zaj%C4%99ciach)
 * [02.  Mimo, że używam konwencji nazewnictwa dla Group.ID (np. org.vistula.kowalskij.test) to nie widzę pożądanej struktury folderów w zakładce projekt](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Tworzenie-projektu-i-Maven#02--mimo-%C5%BCe-u%C5%BCywam-konwencji-nazewnictwa-dla-groupid-np-orgvistulakowalskijtest-to-nie-widz%C4%99-po%C5%BC%C4%85danej-struktury-folder%C3%B3w-w-zak%C5%82adce-projekt)
+* [03. Dlaczego po otwarciu projektu z zajęć w pliku `pom.xml` wszystko wygląda w porządku (nic nie podkreśla na czerwono), a w momencie stworzenia własnego projektu i skopiowaniu struktury pliku `pom.xml` do swojego pliku `pom.xml` podkreśla mi wersję importowanych frameworków](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Tworzenie-projektu-i-Maven#03-dlaczego-po-otwarciu-projektu-z-zaj%C4%99%C4%87-w-pliku-pomxml-wszystko-wygl%C4%85da-w-porz%C4%85dku-nic-nie-podkre%C5%9Bla-na-czerwono-a-w-momencie-stworzenia-w%C5%82asnego-projektu-i-skopiowaniu-struktury-pliku-pomxml-do-swojego-pliku-pomxml-podkre%C5%9Bla-mi-wersj%C4%99-importowanych-framework%C3%B3w)
 
 # 01. W jaki sposób mogę stworzyć projekt tak jak tworzyliśmy go na zajęciach?
 1. Otwórz Intellij
