@@ -1,3 +1,7 @@
+* [01. Jaki jest termin oddawania zadań domowych?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Tematy-organizacyjne#01-jaki-jest-termin-oddawania-zada%C5%84-domowych)
+* [02. Jakie są konsekwencje nieoddania prac w terminie?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Tematy-organizacyjne#02-jakie-s%C4%85-konsekwencje-nieoddania-prac-w-terminie)
+* [03. Jaki będzie algorytm wystawiania ocen?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Tematy-organizacyjne#03-jaki-b%C4%99dzie-algorytm-wystawiania-ocen)
+
 # 01. Jaki jest termin oddawania zadań domowych?
 Umówmy się na "tydzień przed następnym zjazdem", żebym miał czas na sparwdzenie i poprawienie wszystkich prac. Czyli tak by się kształtował grafik
 * 06.11 dzień 1 -> zadanie domowe do 27.11
