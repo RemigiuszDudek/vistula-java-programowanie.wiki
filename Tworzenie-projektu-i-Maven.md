@@ -10,4 +10,10 @@ Spis pytań
 4. Wypełnij `GroupId`, `ArtefactId` -> Next
 5. Wypełnij pole `Project Name` znaczącą nazwą
 6. Finish
+7. Następująca struktura katalogów oraz "goły" `pom.xml` zostaną stworzone
+![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/Maven01c-ProjectStructure.PNG)
+
+# 02.  Mimo, że używam konwencji nazewnictwa dla Group.ID (np. org.vistula.kowalskij.test) to nie widzę pożądanej struktury folderów w zakładce projekt
+Struktura o której mówisz to pakiety Java'owe. Po stworzeniu projektu ani Maven ani Intellij nie utworzą nam pakietów, trzeba je utworzyć ręcznie. Klikając prawym przyciskiem muszy (lub wciskając skrót CTRL+Insert) na katalog `java` w katalogu `src/main` lub `src/test` w zależności od tego czy chcemy stworzyć pakiet w kodzie produkcyjnym czy też w kodzie testowym.
+![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/CreateProject02-CreatePackage.png)
 
