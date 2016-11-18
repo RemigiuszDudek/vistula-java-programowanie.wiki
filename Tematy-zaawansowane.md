@@ -1,3 +1,6 @@
+Spis pytań
+* [01. Wszędzie gdzie czytam o automatach i Selenium piszą o Eclipse i Python](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Tematy-zaawansowane#01-wsz%C4%99dzie-gdzie-czytam-o-automatach-i-selenium-pisz%C4%85-o-eclipse-i-python)
+
 # 01. Wszędzie gdzie czytam o automatach i Selenium piszą o Eclipse i Python
 Selenium możemy zintegrować zarówno z Python'em jak i z Java'ą (a tak na prawdę to jeszcze z C#, Ruby, JavaScript, Perl). Nie ma większego znaczenia, którą technologię wybierzesz, polecam wybrać tą, w której ekspertów masz dookoła siebie w pracy - chętniej pomogą. Jeśli chodzi o Eclipse .vs. Intellij to również są tylko narzędzia, możemy tworzyć kod w Javie zarówno korzystając z Eclipse'a jak i z Intellij. W tym przypadku także polecam wybrać to narzędzie, które wykorzystujecie w projekcie z tego samego powodu - więcej ludzi, którzy mogą pomóc. 
 
