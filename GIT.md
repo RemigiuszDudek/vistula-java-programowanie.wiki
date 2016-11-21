@@ -1,3 +1,9 @@
+Spis pytań:
+* [Jak interpretować repozytorium GITa?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/GIT#jak-interpretowa%C4%87-repozytorium-gita)
+* [Jakie pliki powinny znaleźć się w repozytorium kodu a jakie nie?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/GIT#jakie-pliki-powinny-znale%C5%BA%C4%87-si%C4%99-w-repozytorium-kodu-a-jakie-nie)
+* [Jak poinstruować Intelij IDEA aby nie proponowała swoich plików konfiguracyjnych do dodania do GITa?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/GIT#jak-poinstruowa%C4%87-intelij-idea-aby-nie-proponowa%C5%82a-swoich-plik%C3%B3w-konfiguracyjnych-do-dodania-do-gita)
+
+
 # Jak interpretować repozytorium GITa?
 Jedno repozytorium GITowe odpowiada ideowo jednej aplikacji, jeśli rzucicie okiem na konta github'owe organizacji, które wytyczają kierunki rozwoju naszej branży zbaczycie jak bardzo granularne są ich repozytoria:
 * [Netflix](https://github.com/Netflix)
