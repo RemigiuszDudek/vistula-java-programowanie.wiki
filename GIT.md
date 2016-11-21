@@ -2,3 +2,25 @@
 Jedno repozytorium GITowe odpowiada ideowo jednej aplikacji, jeśli rzucicie okiem na konta github'owe organizacji, które wytyczają kierunki rozwoju naszej branży zbaczycie jak bardzo granularne są ich repozytoria:
 * [Netflix](https://github.com/Netflix)
 * [Spring](https://github.com/spring-projects)
+
+# Jakie pliki powinny znaleźć się w repozytorium kodu a jakie nie?
+W repozytorium powinny znaleźć się wszystkie pliki, które są wymagane do tego by zbudować aplikację czyli:
+* kod źródłowy (zarówno produkcyjny jak i testy)
+* pliki konfiguracyjne
+* pliki/skrypty potrzebne do zbudowania projektu (ex. pom.xml)
+
+Jeśli ktoś zagłębi się w przyszłości w tematykę Continuous Delivery/Deployment zobaczy, że jest jeszcze kilka jakościowo innych rodzajów plików, które powinny się znaleźć w repo.
+
+Co natomiast nie powinno się znaleźć w repozytorium:
+* binarki waszego projektu - inne binarki, które są wymagane do przeprowadzenia testów (ex. gecko) czy też do zbudowania projektu (ex. gradle wrapper) są wyjątkami od tej reguły
+* pliki konfiguracyjne narzędzia programistycznego (Idea, Eclipse)
+* dowolne inne pliki nie związane z projektem
+
+# Jak poinstruować Intelij IDEA aby nie proponowała swoich plików konfiguracyjnych do dodania do GITa?
+Idea w swoim okienku `Version control` udostępnia mechanizm ignorowania plików:
+[obrazek]
+1. Wchodzicie do okienka `Version control`
+2. Klikacie prawym przyciskiem myszy na plik, ktory chcecie zignorować
+3. Wyskoczy wam następujące okienko gdzie macie możliwość zignorowania tylko tego pliku, wszystkich plików w określonym katalogu, wszystkich plików spełniających określony pattern (wybierzcie wszystkie pliki z katalogu .idea)
+[obrazek]
+4. Klikacie ok a następnie refresh w oknie `Version control`
