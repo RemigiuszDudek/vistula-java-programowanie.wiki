@@ -20,7 +20,7 @@ Co natomiast nie powinno się znaleźć w repozytorium:
 Idea w swoim okienku `Version control` udostępnia mechanizm ignorowania plików:
 ![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/Git03a-Ignore.png)
 * Wchodzicie do okienka `Version control`
-* Klikacie prawym przyciskiem myszy na plik, ktory chcecie zignorować
+* Klikacie prawym przyciskiem myszy na plik, ktory chcecie zignorować -> `Ignore...`
 * Wyskoczy wam następujące okienko gdzie macie możliwość zignorowania tylko tego pliku, wszystkich plików w określonym katalogu, wszystkich plików spełniających określony pattern (wybierzcie wszystkie pliki z katalogu .idea)
 ![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/Git03b-Ignore.png)
 * Klikacie ok a następnie refresh w oknie `Version control`
