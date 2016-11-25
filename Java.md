@@ -89,7 +89,7 @@ public class HomePageTest extends WebPageTest {
       //coś tu testuję
     }
 }
-``
+```
 Podsumowując są dwie motywacje dlaczego możemy chcieć użyć dziedziczenia:
 ## Chcemy rozszerzyć funkcjonalność klasy 
 ## Chcemy  usunąć duplikację
