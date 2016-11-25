@@ -91,7 +91,7 @@ public class HomePageTest extends WebPageTest {
 }
 ```
 Podsumowując są dwie motywacje dlaczego możemy chcieć użyć dziedziczenia:
-## Chcemy rozszerzyć funkcjonalność klasy 
-## Chcemy  usunąć duplikację
+1. Chcemy rozszerzyć funkcjonalność klasy 
+2. Chcemy  usunąć duplikację
 
 Żeby oddać w pełni sprawiedliwość powiem wam, że odpowiedź na pytanie kiedy użyć dziedziczenia a kiedy go nie używać jest nieco bardziej skomplikowana natomiast jest to temat dużo bardziej zaawansowany. Dla zainteresowanych polecam wpisanie "kompozycja a dziedziczenie" lub "composition over inheritance".
