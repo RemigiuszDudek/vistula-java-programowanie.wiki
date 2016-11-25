@@ -96,3 +96,27 @@ Podsumowując są dwie motywacje dlaczego możemy chcieć użyć dziedziczenia:
 + Chcemy  usunąć duplikację
 
 Żeby oddać w pełni sprawiedliwość powiem wam, że odpowiedź na pytanie kiedy użyć dziedziczenia a kiedy go nie używać jest nieco bardziej skomplikowana natomiast jest to temat dużo bardziej zaawansowany. Dla zainteresowanych polecam wpisanie "kompozycja a dziedziczenie" lub "composition over inheritance".
+
+# Co to znaczy, że w konstruktorze nie definiujemy zwracanego typu?
+Konstruktor służy do tworzenia instancji danej klasy np:
+```
+class Osoba {
+  private String imię;
+  private String nazwisko;
+  
+  //to jest konstruktor
+  public Osoba(String imię, String nazwisko) {
+    this.imię = imię;
+    this. nazwisko = nazwisko;
+  }
+
+  public String imię() {
+    return this.imię;
+  }
+
+  public String nazwisko() {
+    return this.nazwisko;
+  }
+}
+```
+Konstruktor wygląda trochę jak metoda tylko właśnie nie ma zdefiniowanego zwracanego Typu. Ta definicja nie jest potrzebna, bo Typem/Klasą obiektu tworzonego przez konstruktor jest **zawsze** klasa w której konstruktor jest zdefiniowany. W powyższym przykładzie typem jest `Osoba`.
