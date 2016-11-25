@@ -121,3 +121,25 @@ class Osoba {
 }
 ```
 Konstruktor wygląda trochę jak metoda tylko właśnie nie ma zdefiniowanego zwracanego Typu. Typem/Klasą obiektu tworzonego przez konstruktor jest **zawsze** klasa w której konstruktor jest zdefiniowany. W powyższym przykładzie typem jest `Osoba`.
+
+# 06. Do czego służy framework?
+Framework to narzędzie, które ułatwia nam pracę. Frameworki mogą być bardzo różne i służyć do różnych rzeczy dlatego najprościej będzie mi to wytłumaczyć na przykładach:
+* JUnit - nie przejmujemy się tym jak klasy testowe są instancjowane, jak są uruchamiane. Wystarczy że zaanotujemy metodę w klasię i framework już będzie wiedział że to jest metoda do wykonania (oczywiście framework narzuca na nas pewne ograniczenia np. metoda powinna być publiczna, nie powinna nic zwracać i nie może brać parametrów)
+```
+@Test
+public void shouldBehaveProperly() {
+  //some test
+}
+``` 
+* JUnitParams - framework do pisania testów parametryzowanych - pozwala poprzez dodanie anotacji `@Parameters({"1", "2", "3"}` przekazanie parametru do testu
+```
+@Test
+@Parameters({"18","20","67"})
+public void shouldBeConsideredAsAbleToWork(int age) {
+  //some test
+}
+``` 
+* JBehave - pozwala tworzyć dokumentację wykonywalną, której każde zdanie jest kojarzone z konkretnym testem do wykonania (poniższy przykład jest wzięty z głównej strony [JBehave](http://jbehave.org/))
+![](http://jbehave.org/images/Images.001.png)
+![](http://jbehave.org/images/Images.002.png)
+Oczywiście instnieją też framework'i nietestowe ale myślę, że 
