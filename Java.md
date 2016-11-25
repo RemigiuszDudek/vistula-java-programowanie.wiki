@@ -4,6 +4,7 @@ Spis pytań
 * [03. Jaką polecasz literaturę do Javy? Najlepiej jakąś książkę z ćwiczeniami?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#03-jak%C4%85-polecasz-literatur%C4%99-do-javy-najlepiej-jak%C4%85%C5%9B-ksi%C4%85%C5%BCk%C4%99-z-%C4%87wiczeniami)
 * [04. Co to jest dziedziczenie?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#04-co-to-jest-dziedziczenie)
 * [05. Co to znaczy, że w konstruktorze nie definiujemy zwracanego typu?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#co-to-znaczy-%C5%BCe-w-konstruktorze-nie-definiujemy-zwracanego-typu)
+* [06. Do czego służy framework?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#06-do-czego-s%C5%82u%C5%BCy-framework)
 
 # 01. W jaki sposób mogę utworzyć klasę main?
 Przykład klasy z metodą main zamieściłem w niniejszym repozytorium [Main.java](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/java/org/vistula/dudekre/Main.java)
@@ -142,4 +143,4 @@ public void shouldBeConsideredAsAbleToWork(int age) {
 * JBehave - pozwala tworzyć dokumentację wykonywalną, której każde zdanie jest kojarzone z konkretnym testem do wykonania (poniższy przykład jest wzięty z głównej strony [JBehave](http://jbehave.org/))
 ![](http://jbehave.org/images/Images.001.png)
 ![](http://jbehave.org/images/Images.002.png)
-Oczywiście instnieją też framework'i nietestowe ale myślę, że 
+Oczywiście instnieją też framework'i nietestowe, których możemy użyć w kodzie produkcyjnym aplikacji ale zazwyczaj są one nieco bardziej skomplikowane więc jak na razie skupmy się na frameworkach testowych.
