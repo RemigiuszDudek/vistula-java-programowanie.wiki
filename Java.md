@@ -21,3 +21,77 @@ Jak bardzo dużo rzeczy w Intellij, skróty działają kontekstowo. Jeśli w dan
 * [Java for testers](https://leanpub.com/javaForTesters) - przeglądnąłem tylko darmową próbkę na leanpub'ie, nie mniej słyszałem wiele dobrego o tej książce i z próbki widzę, że jest napisana w podobnym duchu jak ja prowadzę zajęcia  no i ma również dużo ćwiczeń - potencjalny minus, nie ma tłumaczenia na język polski
 * [Kurs na Udemy - Java for complete beginners](https://www.udemy.com/java-tutorial/) - dobry kurs, niestety tylko po angielsku
 * [Kurs na "Kobiety do kodu"](http://kobietydokodu.pl/kurs-javy/) - pomimo "sugerowanej" grupy docelowej ;-), myślę że ów kurs będzie wartościowy dla całej grupy, choć jeśli chodzi o ćwiczenia to trochę słabiej
+
+# 04. Co to jest dziedziczenie?
+Dziedziczenie należy rozumieć jako relację "coś jest czymś" np. "Student jest Osobą", "Wykładowca jest Osobą".
+Modelując taką rzeczywistość moglibyśmy się zdecydować na dziedziczenie:
+```
+class Osoba {
+  private String imię;
+  private String nazwisko;
+  
+  public Osoba(String imię, String nazwisko) {
+    this.imię = imię;
+    this. nazwisko = nazwisko;
+  }
+
+  public String imię() {
+    return this.imię;
+  }
+
+  public String nazwisko() {
+    return this.nazwisko;
+  }
+}
+
+class Student extends Osoba {
+  private List<Integer> oceny;
+
+  public Student(String imię, String nazwisko) {
+    super(imię, nazwisko);
+  }
+  
+  public dodajOcenę(Integer ocena) {
+    oceny.add(ocena);
+  }
+
+  public float średniaOcen() {
+    return średnia(oceny); //trzeba by zaimplementować metodę średnia
+  }
+}
+```
+W powyższej sytuacji klasa `Student` *rozszerza* klasę `Osoba`. Korzysta z wszystkich pól/metod zdefiniowanych w klasie bazowej `Osoba` i dodaje nową funkcjonalność związaną z ocenami.
+
+Nieco inny przykład dziedziczenia to sytuacja gdy mamy wiele klas dzielących wspólne części i nie chcemy się powtarzać. Przykład: piszemy testy stronki webowej i nie chcemy non-stop instancjonować webdriver'a (jest to zarówno duplikacja z perspektywy kodu jak i strata czasu) w takiej sytuacji również możemy zdecydować się na dziedziczenie:
+
+```
+//słówko abstract mówi o tym, że intencją twórcy klasy było nieinstancjonowanie tej klasy
+public abstract class WebPageTest { 
+    protected static WebDriver webDriver;
+
+    @BeforeClass
+    public static void setUpClass() {
+        webDriver = new FirefoxDriver();
+    }
+
+    @AfterClass
+    public static void cleanWebdriver() {
+        webDriver.quit();
+    }
+}
+
+public class HomePageTest extends WebPageTest {
+    // mam dostęp do obiektu webDriver zainicjowanego w klasie nadrzędnej
+    private HomePage homePage = new HomePage(webDriver);
+
+    @Test
+    public void shouldHaveExpectedPosts() {
+      //coś tu testuję
+    }
+}
+``
+Podsumowując są dwie motywacje dlaczego możemy chcieć użyć dziedziczenia:
+## Chcemy rozszerzyć funkcjonalność klasy 
+## Chcemy  usunąć duplikację
+
+Żeby oddać w pełni sprawiedliwość powiem wam, że odpowiedź na pytanie kiedy użyć dziedziczenia a kiedy go nie używać jest nieco bardziej skomplikowana natomiast jest to temat dużo bardziej zaawansowany. Dla zainteresowanych polecam wpisanie "kompozycja a dziedziczenie" lub "composition over inheritance".
