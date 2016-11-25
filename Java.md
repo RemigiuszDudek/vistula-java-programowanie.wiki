@@ -3,6 +3,7 @@ Spis pytań
 * [02. Z niewiadomych przyczyn nie działa mi skrót sout](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#02-z-niewiadomych-przyczyn-nie-dzia%C5%82a-mi-skr%C3%B3t-sout)
 * [03. Jaką polecasz literaturę do Javy? Najlepiej jakąś książkę z ćwiczeniami?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#03-jak%C4%85-polecasz-literatur%C4%99-do-javy-najlepiej-jak%C4%85%C5%9B-ksi%C4%85%C5%BCk%C4%99-z-%C4%87wiczeniami)
 * [04. Co to jest dziedziczenie?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#04-co-to-jest-dziedziczenie)
+* [05. Co to znaczy, że w konstruktorze nie definiujemy zwracanego typu?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#co-to-znaczy-%C5%BCe-w-konstruktorze-nie-definiujemy-zwracanego-typu)
 
 # 01. W jaki sposób mogę utworzyć klasę main?
 Przykład klasy z metodą main zamieściłem w niniejszym repozytorium [Main.java](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/java/org/vistula/dudekre/Main.java)
@@ -119,4 +120,4 @@ class Osoba {
   }
 }
 ```
-Konstruktor wygląda trochę jak metoda tylko właśnie nie ma zdefiniowanego zwracanego Typu. Ta definicja nie jest potrzebna, bo Typem/Klasą obiektu tworzonego przez konstruktor jest **zawsze** klasa w której konstruktor jest zdefiniowany. W powyższym przykładzie typem jest `Osoba`.
+Konstruktor wygląda trochę jak metoda tylko właśnie nie ma zdefiniowanego zwracanego Typu. Typem/Klasą obiektu tworzonego przez konstruktor jest **zawsze** klasa w której konstruktor jest zdefiniowany. W powyższym przykładzie typem jest `Osoba`.
