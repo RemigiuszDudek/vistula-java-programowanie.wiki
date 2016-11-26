@@ -97,7 +97,7 @@ Podsumowując są dwie motywacje dlaczego możemy chcieć użyć dziedziczenia:
 + Chcemy rozszerzyć funkcjonalność klasy 
 + Chcemy  usunąć duplikację
 
-Żeby oddać w pełni sprawiedliwość powiem wam, że odpowiedź na pytanie kiedy użyć dziedziczenia a kiedy go nie używać jest nieco bardziej skomplikowana natomiast jest to temat dużo bardziej zaawansowany. Dla zainteresowanych polecam wpisanie "kompozycja a dziedziczenie" lub "composition over inheritance".
+Żeby oddać w pełni sprawiedliwość powiem wam, że odpowiedź na pytanie kiedy użyć dziedziczenia a kiedy go nie używać jest nieco bardziej skomplikowana natomiast jest to temat dużo bardziej zaawansowany. Dla zainteresowanych polecam wpisanie w google "kompozycja a dziedziczenie" lub "composition over inheritance".
 
 # Co to znaczy, że w konstruktorze nie definiujemy zwracanego typu?
 Konstruktor służy do tworzenia instancji danej klasy np:
