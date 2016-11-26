@@ -121,7 +121,7 @@ class Osoba {
   }
 }
 ```
-Konstruktor wygląda trochę jak metoda tylko właśnie nie ma zdefiniowanego zwracanego Typu. Typem/Klasą obiektu tworzonego przez konstruktor jest **zawsze** klasa w której konstruktor jest zdefiniowany. W powyższym przykładzie typem jest `Osoba`.
+Konstruktor wygląda trochę jak metoda tylko właśnie nie ma zdefiniowanego zwracanego Typu. Typem/Klasą obiektu tworzonego przez konstruktor jest **zawsze** klasa w której konstruktor jest zdefiniowany. W powyższym przykładzie typem jest `Osoba`. Jeszcze jedna ważna rzecz - nazwa konstruktora **musi** być taka sama jak nazwa klasy w której konstruktor jest zdefiniowany.
 
 # 06. Do czego służy framework?
 Framework to narzędzie, które ułatwia nam pracę. Frameworki mogą być bardzo różne i służyć do różnych rzeczy dlatego najprościej będzie mi to wytłumaczyć na przykładach:
