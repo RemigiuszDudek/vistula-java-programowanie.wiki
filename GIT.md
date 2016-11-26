@@ -8,6 +8,7 @@ Spis pytań:
 Jedno repozytorium GITowe odpowiada ideowo jednej aplikacji, jeśli rzucicie okiem na konta github'owe organizacji, które wytyczają kierunki rozwoju naszej branży zbaczycie jak bardzo granularne są ich repozytoria:
 * [Netflix](https://github.com/Netflix)
 * [Spring](https://github.com/spring-projects)
+
 Jeszcze jedna ważna rzecz. Repozytorium po ściągnięciu powinno się bez problemu kompilować i wszystkie testy powinny się odpalać i kończyć sukcesem. Generalnie projekt powinien być stworzony zgodnie z konwencjami o których mówiliśmy na zajęciach.
 
 # Jakie pliki powinny znaleźć się w repozytorium kodu a jakie nie?
