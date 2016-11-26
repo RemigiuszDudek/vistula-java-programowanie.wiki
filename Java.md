@@ -14,7 +14,7 @@ public static void main(String[] args) {
   //coś co ma się dziać po uruchomieniu programu
 }
 ```
-Ważne by zaznaczyć, iż do żadnego ćwieczenia nie potrzebujecie tworzyć takiej klasy/metody.
+Ważne by zaznaczyć, iż _**do żadnego ćwieczenia nie potrzebujecie tworzyć takiej klasy/metody**_.
 
 # 02. Z niewiadomych przyczyn nie działa mi skrót sout
 Jak bardzo dużo rzeczy w Intellij, skróty działają kontekstowo. Jeśli w danym kontekście nie ma on sensu (np. poza metodą), Intellij nie będzie podpowidała i będzie to traktowała jako błąd. Zatem gdzie działa skrót `sout`, tylko w ciele metody.
