@@ -25,7 +25,16 @@ Co natomiast nie powinno się znaleźć w repozytorium:
 * dowolne inne pliki nie związane z projektem
 
 # Jak poinstruować Intelij IDEA aby nie proponowała swoich plików konfiguracyjnych do dodania do GITa?
-Idea w swoim okienku `Version control` udostępnia mechanizm ignorowania plików:
+Mamy na to dwa sposoby
+
+a) dodanie, w głównym katalogu projektu, pliku `.gitignore` zawierającego następujące linie
+```
+.idea/
+target/
+*.iml
+```
+
+b) Idea w swoim okienku `Version control` udostępnia mechanizm ignorowania plików:
 ![](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/resources/pictures/Git03a-Ignore.png)
 * Wchodzicie do okienka `Version control`
 * Klikacie prawym przyciskiem myszy na plik, ktory chcecie zignorować -> `Ignore...`
