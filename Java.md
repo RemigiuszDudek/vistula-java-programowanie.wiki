@@ -5,6 +5,7 @@ Spis pytań
 * [04. Co to jest dziedziczenie?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#04-co-to-jest-dziedziczenie)
 * [05. Co to znaczy, że w konstruktorze nie definiujemy zwracanego typu?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#co-to-znaczy-%C5%BCe-w-konstruktorze-nie-definiujemy-zwracanego-typu)
 * [06. Do czego służy framework?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#06-do-czego-s%C5%82u%C5%BCy-framework)
+* [08. Pętla `while`](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java/_edit#08-p%C4%99tla-while)
 
 # 01. W jaki sposób mogę utworzyć klasę main?
 Przykład klasy z metodą main zamieściłem w niniejszym repozytorium [Main.java](https://github.com/RemigiuszDudek/vistula-java-programowanie/blob/master/src/main/java/org/vistula/dudekre/Main.java)
@@ -156,6 +157,7 @@ public void basicForLoop() {
         System.out.println(i);
     }
 }
+```
 * druga forma pętli for służy do przejścia przez wszystkie obiekty danej kolekcji i potencjalnie wykonanie jakichś operacji
 ```
 @Test
@@ -173,7 +175,7 @@ public void collectionFor() {
 ```
 
 # 08. Pętla `while`
-Służy do wykonywania danej części kodu, doputy dopóki warunek w pętli jest spełniony. Warunek w pętli podobnie jak w przypadku dyrektywy `if` musi ewaluować się do zmiennej typu `boolean` (true/false).
+Służy do wykonywania danej części kodu, dopóty dopóki warunek w pętli jest spełniony. Warunek w pętli podobnie jak w przypadku dyrektywy `if` musi ewaluować się do zmiennej typu `boolean` (true/false).
 ```
 @Test
 public void basicWhileLoop() {
