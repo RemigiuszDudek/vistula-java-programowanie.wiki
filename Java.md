@@ -147,7 +147,7 @@ Oczywiście instnieją też framework'i nietestowe, których możemy użyć w ko
 
 # 07. Pętla `for`
 Ma dwie formy:
-#* w podstawowej formie służy do wykonania tej samej operacji "n" razy (w przykładzie poniżej 10 razy)
+* w podstawowej formie służy do wykonania tej samej operacji "n" razy (w przykładzie poniżej 10 razy)
 ```
 @Test
 public void basicForLoop() {
@@ -156,7 +156,7 @@ public void basicForLoop() {
         System.out.println(i);
     }
 }
-#* druga forma pętli for służy do przejścia przez wszystkie obiekty danej kolekcji i potencjalnie wykonanie jakichś operacji
+* druga forma pętli for służy do przejścia przez wszystkie obiekty danej kolekcji i potencjalnie wykonanie jakichś operacji
 ```
 @Test
 public void collectionFor() {
