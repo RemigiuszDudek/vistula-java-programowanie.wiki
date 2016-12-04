@@ -5,6 +5,7 @@ Spis pytań
 * [04. Co to jest dziedziczenie?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#04-co-to-jest-dziedziczenie)
 * [05. Co to znaczy, że w konstruktorze nie definiujemy zwracanego typu?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#co-to-znaczy-%C5%BCe-w-konstruktorze-nie-definiujemy-zwracanego-typu)
 * [06. Do czego służy framework?](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java#06-do-czego-s%C5%82u%C5%BCy-framework)
+* [07. Pętla `for`](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java/_edit#07-p%C4%99tla-for)
 * [08. Pętla `while`](https://github.com/RemigiuszDudek/vistula-java-programowanie/wiki/Java/_edit#08-p%C4%99tla-while)
 
 # 01. W jaki sposób mogę utworzyć klasę main?
