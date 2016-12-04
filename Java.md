@@ -144,3 +144,43 @@ public void shouldBeConsideredAsAbleToWork(int age) {
 ![](http://jbehave.org/images/Images.001.png)
 ![](http://jbehave.org/images/Images.002.png)
 Oczywiście instnieją też framework'i nietestowe, których możemy użyć w kodzie produkcyjnym aplikacji ale zazwyczaj są one nieco bardziej skomplikowane więc jak na razie skupmy się na frameworkach testowych.
+
+# 07. Pętla `for`
+Ma dwie formy:
+#* w podstawowej formie służy do wykonania tej samej operacji "n" razy (w przykładzie poniżej 10 razy)
+```
+@Test
+public void basicForLoop() {
+    // for (warunek początkowy; warunek kontynuacji; operacja na zakończenie pętli)
+    for (int i = 0; i < 10; i++) {
+        System.out.println(i);
+    }
+}
+#* druga forma pętli for służy do przejścia przez wszystkie obiekty danej kolekcji i potencjalnie wykonanie jakichś operacji
+```
+@Test
+public void collectionFor() {
+    ArrayList<WebPage> webPages = new ArrayList<WebPage>();
+    webPages.add(new WebPage("title1"));
+    webPages.add(new WebPage("title2"));
+    webPages.add(new WebPage("title3"));
+    webPages.add(new WebPage("title4"));
+        
+    for (WebPage webPage : webPages) {
+        System.out.println(webPage.getTitle());
+    }
+}
+```
+
+# 08. Pętla `while`
+Służy do wykonywania danej części kodu, doputy dopóki warunek w pętli jest spełniony. Warunek w pętli podobnie jak w przypadku dyrektywy `if` musi ewaluować się do zmiennej typu `boolean` (true/false).
+```
+@Test
+public void basicWhileLoop() {
+    int i = 0;
+    while (i < 10) {
+        System.out.println(i);
+        i++;
+    }
+}
+```
