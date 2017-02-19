@@ -20,8 +20,8 @@ Zakładam, że wszyscy chcecie się nauczyć więc wystarczającą karą dla Was
 ```
 | Obecności/Zadania domowe            | 2   | 1   | 0   |
 |-------------------------------------|-----|-----|-----|
-| obeceność na wszystkich zajęciach   | 5.0 | 4.5 | 4.0 |
+| obecność na wszystkich zajęciach    | 5.0 | 4.5 | 4.0 |
 | nieobecność na jednych zajeciach    | 5.0 | 4.5 | 4.0 |
-| obecność tylko na jednych zajęciach | 5.0 | 4.0 | 3.5 |
+| nieobecność na dwóch zajęciach      | 5.0 | 4.0 | 3.5 |
 | brak obecności na zajęciach         | 5.0 | 4.0 | 3.0 |
 ```
