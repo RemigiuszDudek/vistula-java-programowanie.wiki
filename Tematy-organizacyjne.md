@@ -18,9 +18,9 @@ Jeśli ktoś nie zdoła przesłać zadania domowego w wskazanym terminie, konsek
 # 03. Jaki będzie algorytm wystawiania ocen?
 Zakładam, że wszyscy chcecie się nauczyć więc wystarczającą karą dla Was jest fakt, że straciliście kilka niedziel (i być może trochę pieniędzy) niewiele zyskawszy w zamian, dlatego też algorym oceniania jest następujący:
 ```
-| Obcności/Zadania                    | 2   | 1   | 0   |
+| Obecności/Zadania domowe            | 2   | 1   | 0   |
 |-------------------------------------|-----|-----|-----|
-| obceność na wszystkich zajęciach    | 5.0 | 4.5 | 4.0 |
+| obeceność na wszystkich zajęciach   | 5.0 | 4.5 | 4.0 |
 | nieobecność na jednych zajeciach    | 5.0 | 4.5 | 4.0 |
 | obecność tylko na jednych zajęciach | 5.0 | 4.0 | 3.5 |
 | brak obecności na zajęciach         | 5.0 | 4.0 | 3.0 |
